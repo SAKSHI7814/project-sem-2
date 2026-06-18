@@ -1,0 +1,43 @@
+<<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Weather App</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <button id="themeToggle">🌙 Dark Mode</button>
+
+        <h1>🌦 Weather Forecast</h1>
+
+        <div id="clock" class="clock"></div>
+
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter City Name">
+            <button onclick="getWeather()">Search</button>
+        </div>
+
+        <div id="weatherResult" class="weather-card"></div>
+
+        <h2 class="forecast-title">5-Day Forecast</h2>
+
+        <div id="forecastContainer" class="forecast-container"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
